@@ -1,0 +1,10 @@
+{
+  "name": "midas",
+  "description": "MIDAS — build a complete company website + client platform (services pages, client portal, AI blog, admin) operational on first run. By ICONEDOR SARL.",
+  "version": "1.0.0",
+  "author": { "name": "Prince BILOGO", "email": "contact@iconedor.com", "url": "https://iconedor.com" },
+  "homepage": "https://iconedor.com/midas",
+  "repository": "https://github.com/princebilogocode/midas",
+  "license": "MIT",
+  "keywords": ["website", "business", "platform", "cms", "seo", "react", "php", "iconedor"]
+}

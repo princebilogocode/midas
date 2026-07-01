@@ -1,0 +1,6 @@
+# MIDAS — à déposer en api/uploads/.htaccess : empêche l'exécution de code dans les uploads.
+php_flag engine off
+<FilesMatch "\.(php|php3|php4|php5|php7|phtml|pl|py|cgi|asp|sh)$">
+  Require all denied
+</FilesMatch>
+Options -ExecCGI -Indexes

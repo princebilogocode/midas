@@ -1,0 +1,28 @@
+# MIDAS — modèle de .gitignore (renommer en .gitignore à la racine du projet)
+
+# Dépendances
+node_modules/
+apps/*/node_modules/
+
+# Build front
+apps/web/dist/
+apps/web/dev-dist/
+
+# Secrets backend — NE JAMAIS committer
+api/config/config.php
+
+# Médias uploadés en prod
+api/uploads/*
+!api/uploads/.gitkeep
+!api/uploads/.htaccess
+
+# Logs & divers
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Artefacts de déploiement (générés)
+deploy/_bundle_*/
+deploy/*.zip

@@ -1,0 +1,23 @@
+{
+  "name": "midas",
+  "owner": {
+    "name": "Prince BILOGO",
+    "email": "contact@iconedor.com",
+    "url": "https://iconedor.com"
+  },
+  "metadata": {
+    "description": "MIDAS by ICONEDOR SARL — build a full company website + client platform with Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "midas",
+      "source": "./",
+      "description": "Construit un site vitrine premium + plateforme d'entreprise (espace client, blog IA, admin), opérationnel dès la première exécution. Par ICONEDOR SARL.",
+      "version": "1.0.0",
+      "author": { "name": "Prince BILOGO", "url": "https://iconedor.com" },
+      "homepage": "https://iconedor.com/midas",
+      "keywords": ["website", "landing-page", "business", "cms", "php", "react", "seo", "iconedor"]
+    }
+  ]
+}
